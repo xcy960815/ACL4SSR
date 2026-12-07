@@ -5,6 +5,7 @@
 * Telegram频道订阅地址：**[https://t.me/ACL4SSR](https://t.me/ACL4SSR)**
 * [关于中国的互联网](https://github.com/ACL4SSR/ACL4SSR/wiki/关于中国的互联网)
 * [iStoreOS、OpenClash 与 ACL4SSR DNS/分流运维记录](docs/istoreos-openclash-dns-operations.md)
+* [Tailscale Exit Node 下国产 App 变慢与淘宝口令红包排查记录](docs/tailscale-exit-node-adblock-troubleshooting.md)
   
 # 安卓 SSR 去广告ACL规则
   * 屏蔽小米手机和魅族flyme rom系统广告
