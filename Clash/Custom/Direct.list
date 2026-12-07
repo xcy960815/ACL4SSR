@@ -8,3 +8,15 @@ DOMAIN-SUFFIX,quark.cn
 DOMAIN-SUFFIX,w.alikunlun.com
 DOMAIN-SUFFIX,aliyuncs.com
 DOMAIN,ntp.ubuntu.com
+
+# Taobao / Alibaba redirect and SDK hosts misblocked by BanAD / BanProgramAD
+DOMAIN-SUFFIX,tanx.com
+DOMAIN-SUFFIX,g.click.taobao.com
+DOMAIN-SUFFIX,re.m.taobao.com
+DOMAIN-SUFFIX,show.re.taobao.com
+DOMAIN-SUFFIX,redirect.simba.taobao.com
+DOMAIN-SUFFIX,m.simba.taobao.com
+DOMAIN-SUFFIX,pindao.huoban.taobao.com
+DOMAIN-SUFFIX,ai.m.taobao.com
+DOMAIN-SUFFIX,sdkinit.taobao.com
+DOMAIN-SUFFIX,g.tbcdn.cn
