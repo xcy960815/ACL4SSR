@@ -20,3 +20,7 @@ DOMAIN-SUFFIX,pindao.huoban.taobao.com
 DOMAIN-SUFFIX,ai.m.taobao.com
 DOMAIN-SUFFIX,sdkinit.taobao.com
 DOMAIN-SUFFIX,g.tbcdn.cn
+
+# Emby public server (cf.imetyou.top / alist3.imetyou.top)
+DOMAIN-SUFFIX,imetyou.top
+
